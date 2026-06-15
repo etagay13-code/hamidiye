@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bağış Yap — Hamidiye Bağış</title>
+<meta name="description" content="Hamidiye Bağış üzerinden dilediğiniz kategoriye güvenli ve kolay şekilde bağış yapın." />
+<link rel="icon" href="assets/images/logo-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<style>
+  .donate-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+    align-items: flex-start;
+  }
+  .donate-main {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 48px;
+    box-shadow: var(--shadow-md);
+  }
+  .donate-step { margin-bottom: 36px; }
+  .donate-step-label {
+    display: flex; align-items: center; gap: 12px;
+    font-size: 0.78rem; letter-spacing: 0.25em;
+    color: var(--gold-600); font-weight: 700;
+    text-transform: uppercase; margin-bottom: 14px;
+  }
+  .donate-step-num {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold-500), var(--gold-600));
+    color: var(--white); display: inline-flex;
+    align-items: center; justify-content: center;
+    font-size: 0.85rem; font-family: var(--font-display);
+  }
+  .donate-step h3 { margin-bottom: 8px; }
+  .donate-step > p { color: var(--ink-500); margin-bottom: 18px; }
+  .category-pills {
+    display: flex; flex-wrap: wrap; gap: 10px;
+  }
+  .category-pill {
+    padding: 10px 18px; border-radius: var(--radius-pill);
+    border: 1.5px solid var(--cream-200);
+    background: var(--cream-50);
+    color: var(--ink-700);
+    font-size: 0.9rem; font-weight: 500;
+    cursor: pointer; transition: all var(--transition);
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .category-pill:hover { border-color: var(--gold-500); color: var(--emerald-800); }
+  .category-pill.active {
+    background: linear-gradient(135deg, var(--emerald-800), var(--emerald-700));
+    color: var(--white); border-color: transparent;
+  }
+  .category-pill i { color: var(--gold-500); }
+  .category-pill.active i { color: var(--gold-400); }
+
+  .donate-summary {
+    background: linear-gradient(135deg, var(--emerald-900), var(--emerald-800));
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    color: var(--white);
+    position: sticky;
+    top: 110px;
+    overflow: hidden;
+  }
+  .donate-summary::before {
+    content: ''; position: absolute;
+    top: -80px; right: -80px;
+    width: 240px; height: 240px;
+    background: radial-gradient(circle, rgba(201, 169, 97, 0.3), transparent 70%);
+  }
+  .donate-summary h3 { color: var(--white); margin-bottom: 6px; }
+  .donate-summary > p { color: rgba(255,255,255,0.75); margin-bottom: 28px; font-size: 0.95rem; }
+  .summary-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 0; border-top: 1px solid rgba(255,255,255,0.12);
+    position: relative; z-index: 2;
+  }
+  .summary-row:first-of-type { border-top: none; }
+  .summary-row .label { color: rgba(255,255,255,0.75); font-size: 0.9rem; }
+  .summary-row .value { font-weight: 600; color: var(--white); }
+  .summary-total {
+    margin-top: 20px; padding: 24px 0;
+    border-top: 2px solid rgba(201, 169, 97, 0.4);
+    display: flex; justify-content: space-between; align-items: center;
+    position: relative; z-index: 2;
+  }
+  .summary-total .label {
+    font-size: 0.85rem; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--gold-400);
+  }
+  .summary-total .value {
+    font-family: var(--font-display);
+    font-size: 2.4rem; color: var(--white);
+    font-weight: 800; letter-spacing: -0.02em;
+  }
+  .payment-methods {
+    margin-top: 24px;
+    display: flex; gap: 12px; flex-wrap: wrap;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    position: relative; z-index: 2;
+  }
+  .payment-methods img {
+    height: 26px; opacity: 0.85;
+    filter: brightness(0) invert(1);
+  }
+  .pay-badge {
+    background: rgba(255,255,255,0.08);
+    padding: 6px 12px; border-radius: 6px;
+    font-size: 0.75rem; font-weight: 600;
+    letter-spacing: 0.1em; color: rgba(255,255,255,0.85);
+  }
+  @media (max-width: 968px) {
+    .donate-layout { grid-template-columns: 1fr; }
+    .donate-summary { position: static; }
+    .donate-main { padding: 32px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="navbar-logo">
+      <img src="assets/images/logo-main.png" alt="Hamidiye" />
+      <span class="navbar-logo-text">BAĞIŞ<span>PLATFORMU</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Anasayfa</a></li>
+      <li><a href="hakkimizda.html">Hakkımızda</a></li>
+      <li><a href="iletisim.html">İletişim</a></li>
+      <li><a href="bagis-yap.html" class="nav-cta active">Bağış Yap</a></li>
+    </ul>
+    <button class="menu-toggle" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="page-header-bg"></div>
+  <div class="page-header-pattern"></div>
+  <div class="container page-header-content reveal">
+    <div class="breadcrumb">
+      <a href="index.html">Anasayfa</a>
+      <i class="fa-solid fa-chevron-right"></i>
+      <span>Bağış Yap</span>
+    </div>
+    <h1>Bağış Yap</h1>
+    <p>Birkaç adımda güvenli ve hızlı bir şekilde bağışınızı tamamlayın.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <form id="donationForm" class="donate-layout">
+
+      <!-- Main form area -->
+      <div class="donate-main reveal">
+
+        <div class="donate-step">
+          <div class="donate-step-label">
+            <span class="donate-step-num">1</span> KATEGORİ SEÇİN
+          </div>
+          <h3>Hangi bağış kategorisini tercih edersiniz?</h3>
+          <p>Bağışınız seçtiğiniz kategori için emanet olarak kullanılır.</p>
+          <div class="category-pills" id="categoryPills">
+            <button type="button" class="category-pill active" data-cat="Genel Bağış"><i class="fa-solid fa-hand-holding-heart"></i> Genel Bağış</button>
+            <button type="button" class="category-pill" data-cat="Zekat & Fitre"><i class="fa-solid fa-scale-balanced"></i> Zekat & Fitre</button>
+            <button type="button" class="category-pill" data-cat="Fidye"><i class="fa-solid fa-dove"></i> Fidye</button>
+            <button type="button" class="category-pill" data-cat="Kumanya"><i class="fa-solid fa-basket-shopping"></i> Kumanya</button>
+            <button type="button" class="category-pill" data-cat="İftar & Sahur"><i class="fa-solid fa-moon"></i> İftar & Sahur</button>
+            <button type="button" class="category-pill" data-cat="Talebe Sponsorluğu"><i class="fa-solid fa-book-quran"></i> Talebe Sponsorluğu</button>
+            <button type="button" class="category-pill" data-cat="Cuma Sadakası"><i class="fa-solid fa-mosque"></i> Cuma Sadakası</button>
+            <button type="button" class="category-pill" data-cat="Kandil Sadakası"><i class="fa-solid fa-star-and-crescent"></i> Kandil Sadakası</button>
+            <button type="button" class="category-pill" data-cat="Yol Sadakası"><i class="fa-solid fa-route"></i> Yol Sadakası</button>
+          </div>
+        </div>
+
+        <div class="donate-step">
+          <div class="donate-step-label">
+            <span class="donate-step-num">2</span> TUTAR SEÇİN
+          </div>
+          <h3>Bağış tutarını belirleyin</h3>
+          <p>Hazır tutarlardan birini seçebilir veya kendi tutarınızı girebilirsiniz.</p>
+          <div class="amounts-grid">
+            <button type="button" class="amount-option" data-value="5">€5</button>
+            <button type="button" class="amount-option" data-value="10">€10</button>
+            <button type="button" class="amount-option" data-value="25">€25</button>
+            <button type="button" class="amount-option active" data-value="50">€50</button>
+            <button type="button" class="amount-option" data-value="100">€100</button>
+            <button type="button" class="amount-option" data-value="250">€250</button>
+            <button type="button" class="amount-option" data-value="500">€500</button>
+            <button type="button" class="amount-option" data-value="1000">€1.000</button>
+          </div>
+          <input type="number" class="amount-custom" placeholder="Diğer tutar (€)" min="1" />
+        </div>
+
+        <div class="donate-step">
+          <div class="donate-step-label">
+            <span class="donate-step-num">3</span> BİLGİLERİNİZ
+          </div>
+          <h3>İletişim bilgileriniz</h3>
+          <p>Bağış makbuzunuz e-posta adresinize iletilecektir.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="dFirstName">Adınız</label>
+              <input type="text" id="dFirstName" class="form-control" required placeholder="Ad" />
+            </div>
+            <div class="form-group">
+              <label for="dLastName">Soyadınız</label>
+              <input type="text" id="dLastName" class="form-control" required placeholder="Soyad" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="dEmail">E-posta</label>
+              <input type="email" id="dEmail" class="form-control" required placeholder="ornek@mail.com" />
+            </div>
+            <div class="form-group">
+              <label for="dPhone">Telefon (opsiyonel)</label>
+              <input type="tel" id="dPhone" class="form-control" placeholder="+32 ..." />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="dNote">Niyet / Not (opsiyonel)</label>
+            <textarea id="dNote" class="form-control" placeholder="Bağışınızı kimin adına yaptığınızı veya niyetinizi belirtebilirsiniz..."></textarea>
+          </div>
+          <div class="form-group" style="display:flex; align-items:center; gap:10px;">
+            <input type="checkbox" id="anon" style="width:18px; height:18px; accent-color: var(--gold-600);" />
+            <label for="anon" style="margin:0; font-weight:500;">Bağışımı anonim olarak yapmak istiyorum.</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Summary sidebar -->
+      <aside class="donate-summary reveal delay-1">
+        <span class="section-eyebrow" style="color: var(--gold-400); padding-left: 0;">BAĞIŞ ÖZETİ</span>
+        <h3>Vereceğiniz emanet</h3>
+        <p>Aşağıdaki bilgiler seçimlerinize göre otomatik güncellenir.</p>
+
+        <div class="summary-row">
+          <span class="label">Kategori</span>
+          <span class="value" id="sumCategory">Genel Bağış</span>
+        </div>
+        <div class="summary-row">
+          <span class="label">Frekans</span>
+          <span class="value">Tek Seferlik</span>
+        </div>
+        <div class="summary-row">
+          <span class="label">Para Birimi</span>
+          <span class="value">EUR (€)</span>
+        </div>
+
+        <div class="summary-total">
+          <span class="label">Toplam</span>
+          <span class="value">€<span id="sumAmount">50</span></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg" style="width:100%; justify-content:center; margin-top:20px; position:relative; z-index:2;">
+          <i class="fa-solid fa-lock"></i>
+          Güvenli Ödemeye Geç
+        </button>
+
+        <div class="payment-methods">
+          <span class="pay-badge">VISA</span>
+          <span class="pay-badge">MASTERCARD</span>
+          <span class="pay-badge">BANCONTACT</span>
+          <span class="pay-badge">IDEAL</span>
+        </div>
+
+        <div style="margin-top: 20px; font-size: 0.8rem; color: rgba(255,255,255,0.6); position: relative; z-index: 2;">
+          <i class="fa-solid fa-shield-halved" style="color: var(--gold-400);"></i>
+          Tüm bağışlar SSL şifreleme ile korunur.
+        </div>
+      </aside>
+
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/images/logo-main.png" alt="Hamidiye Bağış" />
+        <p>Brüksel Eğitim Merkezi ASBL bünyesinde faaliyet gösteren Hamidiye Bağış, her bağışı emanet bilinciyle ihtiyaç sahibine ulaştırır.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Hızlı Linkler</h4>
+        <ul>
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="bagis-yap.html">Bağış Yap</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Bağış Türleri</h4>
+        <ul>
+          <li><a href="bagis-yap.html?kategori=zekat">Zekat & Fitre</a></li>
+          <li><a href="bagis-yap.html?kategori=kumanya">Kumanya</a></li>
+          <li><a href="yol-sadakasi.html">Yol Sadakası</a></li>
+          <li><a href="bagis-yap.html?kategori=talebe">Talebe Sponsorluğu</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>İletişim</h4>
+        <div class="footer-contact">
+          <div><i class="fa-solid fa-location-dot"></i><span>Dieudonne Lefevrestraat 75<br />1020 Brussel, Belçika</span></div>
+          <div><i class="fa-solid fa-envelope"></i><span>info@hamidiyecami.be</span></div>
+          <div><i class="fa-solid fa-phone"></i><span>+32 493 344 665</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Hamidiye Bağış — Brüksel Eğitim Merkezi ASBL · BE 0777.549.921</div>
+      <div class="footer-bottom-links">
+        <a href="#">Çerez Politikası</a>
+        <a href="#">Gizlilik</a>
+        <a href="#">Disclaimer</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/32493344665" class="whatsapp-float" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+<script src="assets/js/main.js"></script>
+<script>
+  // Live summary
+  const sumCategory = document.getElementById('sumCategory');
+  const sumAmount = document.getElementById('sumAmount');
+  const pills = document.querySelectorAll('.category-pill');
+  pills.forEach(p => p.addEventListener('click', () => {
+    pills.forEach(x => x.classList.remove('active'));
+    p.classList.add('active');
+    sumCategory.textContent = p.dataset.cat;
+  }));
+
+  const updateAmount = () => {
+    const active = document.querySelector('.amount-option.active');
+    const custom = document.querySelector('.amount-custom').value;
+    sumAmount.textContent = custom || active?.dataset.value || '0';
+  };
+  document.querySelectorAll('.amount-option').forEach(opt => opt.addEventListener('click', updateAmount));
+  document.querySelector('.amount-custom').addEventListener('input', updateAmount);
+
+  // Pre-select from URL
+  const params = new URLSearchParams(window.location.search);
+  const cat = params.get('kategori');
+  if (cat) {
+    const map = {
+      'genel': 'Genel Bağış', 'zekat': 'Zekat & Fitre', 'kumanya': 'Kumanya',
+      'iftar-sahur': 'İftar & Sahur', 'talebe': 'Talebe Sponsorluğu',
+      'cuma': 'Cuma Sadakası', 'kandil': 'Kandil Sadakası', 'yol': 'Yol Sadakası'
+    };
+    const target = map[cat];
+    if (target) {
+      pills.forEach(p => {
+        if (p.dataset.cat === target) {
+          pills.forEach(x => x.classList.remove('active'));
+          p.classList.add('active');
+          sumCategory.textContent = target;
+        }
+      });
+    }
+  }
+</script>
+</body>
+</html>

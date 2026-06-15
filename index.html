@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hamidiye Bağış — Hayır ve Bereket Yolunda Birlikteyiz</title>
+<meta name="description" content="Hamidiye Bağış ile zekat, fitre, sadaka, kumanya ve daha pek çok hayır işine güvenle katkıda bulunun. Brüksel merkezli, şeffaf ve emanete sadık." />
+<link rel="icon" href="assets/images/logo-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- ====== NAVBAR ====== -->
+<nav class="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="navbar-logo">
+      <img src="assets/images/logo-main.png" alt="Hamidiye" />
+      <span class="navbar-logo-text">BAĞIŞ<span>PLATFORMU</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Anasayfa</a></li>
+      <li><a href="hakkimizda.html">Hakkımızda</a></li>
+      <li><a href="iletisim.html">İletişim</a></li>
+      <li><a href="bagis-yap.html" class="nav-cta">Bağış Yap</a></li>
+    </ul>
+    <button class="menu-toggle" aria-label="Menü">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ====== HERO ====== -->
+<header class="hero">
+  <div class="hero-slider" id="heroSlider">
+    <div class="hero-slide active" data-branded="false" style="background-image:url('assets/images/slide-11.jpg')"></div>
+    <div class="hero-slide" data-branded="true" style="background-image:url('assets/images/slide-4.jpg')"></div>
+    <div class="hero-slide" data-branded="false" style="background-image:url('assets/images/slide-6.jpg')"></div>
+    <div class="hero-slide" data-branded="true" style="background-image:url('assets/images/slide-5.jpg')"></div>
+    <div class="hero-slide" data-branded="false" style="background-image:url('assets/images/slide-7.jpg')"></div>
+    <div class="hero-slide" data-branded="true" style="background-image:url('assets/images/slide-2.jpg')"></div>
+    <div class="hero-slide" data-branded="false" style="background-image:url('assets/images/slide-8.jpg')"></div>
+    <div class="hero-slide" data-branded="true" style="background-image:url('assets/images/slide-3.jpg')"></div>
+    <div class="hero-slide" data-branded="false" style="background-image:url('assets/images/slide-9.jpg')"></div>
+    <div class="hero-slide" data-branded="false" style="background-image:url('assets/images/slide-10.jpg')"></div>
+    <div class="hero-slide" data-branded="false" style="background-image:url('assets/images/slide-1.jpg')"></div>
+  </div>
+  <div class="hero-pattern"></div>
+  <div class="container hero-content reveal" style="position:relative; z-index:4;">
+    <div class="hero-eyebrow">
+      <span class="dot"></span>
+      <span>BRÜKSEL · HAYIR VE BEREKET</span>
+    </div>
+    <h1>
+      Hayrın <span class="accent">bereketine</span><br />
+      ortak olduğunuz yer.
+    </h1>
+    <p class="hero-lead">
+      Hamidiye Bağış olarak, sizin emanetinizi ihtiyaç sahibine ulaştırmak için
+      şeffaflık ve güven ilkesiyle çalışıyoruz. Zekattan kumanyaya, yol
+      sadakasından talebe sponsorluğuna kadar her hayrınız bir köprü olur.
+    </p>
+    <div class="hero-buttons">
+      <a href="bagis-yap.html" class="btn btn-primary btn-lg">
+        <i class="fa-solid fa-heart"></i>
+        Hemen Bağış Yap
+      </a>
+      <a href="#kategoriler" class="btn btn-ghost btn-lg">
+        Kategorileri Keşfet
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+    <div class="hero-trust">
+      <div class="hero-trust-item">
+        <span class="num" data-count="12500">0</span>
+        <span class="label">Faydalanan Aile</span>
+      </div>
+      <div class="hero-trust-item">
+        <span class="num">€<span data-count="850000">0</span></span>
+        <span class="label">Ulaştırılan Hayır</span>
+      </div>
+      <div class="hero-trust-item">
+        <span class="num"><span data-count="100">0</span>%</span>
+        <span class="label">Şeffaf Süreç</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-controls" id="heroControls">
+    <button class="active" data-slide="0" aria-label="Slide 1"></button>
+    <button data-slide="1" aria-label="Slide 2"></button>
+    <button data-slide="2" aria-label="Slide 3"></button>
+    <button data-slide="3" aria-label="Slide 4"></button>
+    <button data-slide="4" aria-label="Slide 5"></button>
+    <button data-slide="5" aria-label="Slide 6"></button>
+    <button data-slide="6" aria-label="Slide 7"></button>
+    <button data-slide="7" aria-label="Slide 8"></button>
+    <button data-slide="8" aria-label="Slide 9"></button>
+    <button data-slide="9" aria-label="Slide 10"></button>
+    <button data-slide="10" aria-label="Slide 11"></button>
+  </div>
+  <div class="hero-scroll">Aşağı Kaydır</div>
+</header>
+
+<!-- ====== DONATION CATEGORIES ====== -->
+<section class="section" id="kategoriler">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">BAĞIŞ KATEGORİLERİ</span>
+      <h2>Hayrın binbir yolu vardır,<br />siz nereden katkı sunmak istersiniz?</h2>
+      <p>Her bağış kategorimiz, ihtiyacı doğrultusunda farklı bir hayata dokunmak için titizlikle yönetilir.</p>
+    </div>
+
+    <div class="donation-grid">
+      <a href="bagis-yap.html?kategori=genel" class="donation-card reveal">
+        <div class="donation-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+        <h3>Genel Bağış</h3>
+        <p>İhtiyaç sahiplerine ulaştırılmak üzere kurumumuzun değerlendireceği serbest bağış.</p>
+        <span class="arrow">BAĞIŞ YAP
+          <svg width="20" height="12" viewBox="0 0 20 12" fill="none"><path d="M14 1L19 6L14 11M19 6H1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+      </a>
+
+      <a href="bagis-yap.html?kategori=iftar-sahur" class="donation-card reveal delay-1">
+        <div class="donation-icon"><i class="fa-solid fa-moon"></i></div>
+        <h3>İftar & Sahur Bağışı</h3>
+        <p>Ramazan ayında oruçlu kardeşlerimize iftar ve sahur ikramı için katkıda bulunun.</p>
+        <span class="arrow">BAĞIŞ YAP
+          <svg width="20" height="12" viewBox="0 0 20 12" fill="none"><path d="M14 1L19 6L14 11M19 6H1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+      </a>
+
+      <a href="bagis-yap.html?kategori=kumanya" class="donation-card reveal delay-2">
+        <div class="donation-icon"><i class="fa-solid fa-basket-shopping"></i></div>
+        <h3>Kumanya</h3>
+        <p>İhtiyaç sahibi ailelere temel gıda paketleri ulaştırarak sofralarına bereket katın.</p>
+        <span class="arrow">BAĞIŞ YAP
+          <svg width="20" height="12" viewBox="0 0 20 12" fill="none"><path d="M14 1L19 6L14 11M19 6H1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+      </a>
+
+      <a href="bagis-yap.html?kategori=zekat" class="donation-card reveal delay-3">
+        <div class="donation-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+        <h3>Zekat, Fitre & Fidye</h3>
+        <p>İslam'ın direği olan ibadetlerinizi şer'î şartlara uygun şekilde yerine getirin.</p>
+        <span class="arrow">BAĞIŞ YAP
+          <svg width="20" height="12" viewBox="0 0 20 12" fill="none"><path d="M14 1L19 6L14 11M19 6H1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+      </a>
+
+      <a href="bagis-yap.html?kategori=talebe" class="donation-card reveal">
+        <div class="donation-icon"><i class="fa-solid fa-book-quran"></i></div>
+        <h3>Talebe Sponsorluğu</h3>
+        <p>Bir ilim talebesinin eğitim yolculuğunda omuz vererek sadaka-i cariyeye nail olun.</p>
+        <span class="arrow">BAĞIŞ YAP
+          <svg width="20" height="12" viewBox="0 0 20 12" fill="none"><path d="M14 1L19 6L14 11M19 6H1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+      </a>
+
+      <a href="bagis-yap.html?kategori=cuma" class="donation-card reveal delay-1">
+        <div class="donation-icon"><i class="fa-solid fa-mosque"></i></div>
+        <h3>Cuma Sadakası</h3>
+        <p>Cuma günlerinin bereketinden istifade ederek mütevazı bir sadaka ile günü taçlandırın.</p>
+        <span class="arrow">BAĞIŞ YAP
+          <svg width="20" height="12" viewBox="0 0 20 12" fill="none"><path d="M14 1L19 6L14 11M19 6H1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+      </a>
+
+      <a href="bagis-yap.html?kategori=kandil" class="donation-card reveal delay-2">
+        <div class="donation-icon"><i class="fa-solid fa-star-and-crescent"></i></div>
+        <h3>Kandil Sadakası</h3>
+        <p>Mübarek kandil gecelerinin manevi atmosferinde verilen sadakaya ortak olun.</p>
+        <span class="arrow">BAĞIŞ YAP
+          <svg width="20" height="12" viewBox="0 0 20 12" fill="none"><path d="M14 1L19 6L14 11M19 6H1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+      </a>
+
+      <a href="yol-sadakasi.html" class="donation-card reveal delay-3">
+        <div class="donation-icon"><i class="fa-solid fa-route"></i></div>
+        <h3>Yol Sadakası</h3>
+        <p>Yolculuk öncesi ve sonrası verilen sadaka ile yol selâmeti ve bereket talep edin.</p>
+        <span class="arrow">DETAYLI BİLGİ
+          <svg width="20" height="12" viewBox="0 0 20 12" fill="none"><path d="M14 1L19 6L14 11M19 6H1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====== MISSION ====== -->
+<section class="section section-cream">
+  <div class="container">
+    <div class="mission-grid">
+      <div class="mission-image reveal">
+        <span class="mission-badge">Misyonumuz</span>
+        <img src="assets/images/slide-11.jpg" alt="Hamidiye Camii" />
+        <div class="mission-quote">
+          <p class="arabic">"Sadaka belayı def eder, ömrü uzatır."</p>
+          <small>— Hadîs-i Şerîf</small>
+        </div>
+      </div>
+      <div class="mission-content reveal delay-1">
+        <span class="section-eyebrow">BİZ KİMİZ</span>
+        <h2>Emanetinize sadık,<br />hayra giden köprü.</h2>
+        <p>
+          Hamidiye Bağış, Brüksel Eğitim Merkezi ASBL bünyesinde hizmet veren,
+          Belçika'da kayıtlı resmi bir hayır kuruluşudur. Toplumumuzun her bir
+          ferdinin hayır ve hasenata kolayca ulaşabilmesi için kurulmuştur.
+        </p>
+        <p>
+          Topladığımız her bağışı, kayıt altına alınmış usuller ve gönüllüler
+          ağımız aracılığıyla ihtiyaç sahibine doğrudan ulaştırıyoruz.
+          Şeffaflık bizim için bir tercih değil, bir emanet sorumluluğudur.
+        </p>
+
+        <div class="mission-features">
+          <div class="mission-feature">
+            <div class="mission-feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div>
+              <h4>Şeffaf Yönetim</h4>
+              <p>Her bağış kalemini düzenli olarak raporlar, dilediğinizde belgesini paylaşırız.</p>
+            </div>
+          </div>
+          <div class="mission-feature">
+            <div class="mission-feature-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+            <div>
+              <h4>Doğrudan Ulaştırma</h4>
+              <p>Aracısız sistem ile bağışınız ihtiyaç sahibine en kısa sürede ulaşır.</p>
+            </div>
+          </div>
+          <div class="mission-feature">
+            <div class="mission-feature-icon"><i class="fa-solid fa-certificate"></i></div>
+            <div>
+              <h4>Şer'î Hassasiyet</h4>
+              <p>Zekat, fitre ve fidye gibi bağışlar şer'î ölçülere uygun olarak değerlendirilir.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== STATS ====== -->
+<section class="stats-section">
+  <div class="container">
+    <div class="section-head reveal" style="margin-bottom: 60px;">
+      <span class="section-eyebrow" style="color: var(--gold-400);">RAKAMLARLA</span>
+      <h2 style="color: var(--white);">Birlikte yazdığımız hayır hikâyesi</h2>
+    </div>
+    <div class="stats-grid reveal">
+      <div class="stat-item">
+        <span class="stat-num" data-count="12500">0</span>
+        <div class="stat-label">Mutlu Aile</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="48">0</span>
+        <div class="stat-label">Gönüllü Ekibimiz</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="8">0</span>
+        <div class="stat-label">Bağış Kategorisi</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="5">0</span>
+        <div class="stat-label">Yılı Aşkın Tecrübe</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== CTA ====== -->
+<section class="section">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <span class="section-eyebrow" style="color: var(--gold-400);">HAYRINIZ EMANETTE</span>
+      <h2>Bir hayrın kıvılcımını siz yakın.</h2>
+      <p>
+        Küçük bir bağışın bile büyük bir bereket vesilesi olabileceğine inanıyoruz.
+        Şimdi bağış yapın, sevap defterinize katkı sunun.
+      </p>
+      <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
+        <a href="bagis-yap.html" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-heart"></i>
+          Bağış Yap
+        </a>
+        <a href="iletisim.html" class="btn btn-ghost btn-lg">
+          <i class="fa-solid fa-comment"></i>
+          Bize Ulaşın
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/images/logo-main.png" alt="Hamidiye Bağış" />
+        <p>
+          Brüksel Eğitim Merkezi ASBL bünyesinde faaliyet gösteren Hamidiye Bağış,
+          her bağışı emanet bilinciyle ihtiyaç sahibine ulaştırır.
+        </p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Hızlı Linkler</h4>
+        <ul>
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="bagis-yap.html">Bağış Yap</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Bağış Türleri</h4>
+        <ul>
+          <li><a href="bagis-yap.html?kategori=zekat">Zekat & Fitre</a></li>
+          <li><a href="bagis-yap.html?kategori=kumanya">Kumanya</a></li>
+          <li><a href="yol-sadakasi.html">Yol Sadakası</a></li>
+          <li><a href="bagis-yap.html?kategori=talebe">Talebe Sponsorluğu</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>İletişim</h4>
+        <div class="footer-contact">
+          <div>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Dieudonne Lefevrestraat 75<br />1020 Brussel, Belçika</span>
+          </div>
+          <div>
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@hamidiyecami.be</span>
+          </div>
+          <div>
+            <i class="fa-solid fa-phone"></i>
+            <span>+32 493 344 665</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 Hamidiye Bağış — Brüksel Eğitim Merkezi ASBL · BE 0777.549.921</div>
+      <div class="footer-bottom-links">
+        <a href="#">Çerez Politikası</a>
+        <a href="#">Gizlilik</a>
+        <a href="#">Disclaimer</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/32493344665" class="whatsapp-float" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>İletişim — Hamidiye Bağış</title>
+<meta name="description" content="Hamidiye Bağış ile iletişime geçin. Brüksel'deki adresimiz, telefonumuz ve mesaj formu." />
+<link rel="icon" href="assets/images/logo-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="navbar-logo">
+      <img src="assets/images/logo-main.png" alt="Hamidiye" />
+      <span class="navbar-logo-text">BAĞIŞ<span>PLATFORMU</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Anasayfa</a></li>
+      <li><a href="hakkimizda.html">Hakkımızda</a></li>
+      <li><a href="iletisim.html" class="active">İletişim</a></li>
+      <li><a href="bagis-yap.html" class="nav-cta">Bağış Yap</a></li>
+    </ul>
+    <button class="menu-toggle" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="page-header-bg"></div>
+  <div class="page-header-pattern"></div>
+  <div class="container page-header-content reveal">
+    <div class="breadcrumb">
+      <a href="index.html">Anasayfa</a>
+      <i class="fa-solid fa-chevron-right"></i>
+      <span>İletişim</span>
+    </div>
+    <h1>İletişim</h1>
+    <p>Sorularınız, önerileriniz ve bağış konularında size yardımcı olmak için buradayız.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info-card reveal">
+        <span class="section-eyebrow" style="color: var(--gold-400);">BİZE ULAŞIN</span>
+        <h3>Her zaman bir telefon kadar yakınız.</h3>
+        <p>Bağış, gönüllülük veya iş birliği için bize doğrudan ulaşabilirsiniz.</p>
+
+        <div class="contact-info-item">
+          <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <h5>Adres</h5>
+            <p>Dieudonne Lefevrestraat 75<br />1020 Brussel, Belçika</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <h5>E-posta</h5>
+            <p>info@hamidiyecami.be</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="icon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <h5>Telefon</h5>
+            <p>+32 493 344 665</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <div>
+            <h5>WhatsApp Destek</h5>
+            <p>+32 493 344 665</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="icon"><i class="fa-solid fa-id-card"></i></div>
+          <div>
+            <h5>Vergi Numarası</h5>
+            <p>BE 0777.549.921</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal delay-1" id="contactForm">
+        <h3>Bize Mesaj Gönderin</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">Adınız</label>
+            <input type="text" id="firstName" class="form-control" required placeholder="Ad" />
+          </div>
+          <div class="form-group">
+            <label for="lastName">Soyadınız</label>
+            <input type="text" id="lastName" class="form-control" required placeholder="Soyad" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">E-posta</label>
+            <input type="email" id="email" class="form-control" required placeholder="ornek@mail.com" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Telefon</label>
+            <input type="tel" id="phone" class="form-control" placeholder="+32 ..." />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Konu</label>
+          <input type="text" id="subject" class="form-control" required placeholder="Mesaj konusu" />
+        </div>
+        <div class="form-group">
+          <label for="message">Mesajınız</label>
+          <textarea id="message" class="form-control" required placeholder="Mesajınızı buraya yazınız..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg" style="width:100%; justify-content:center;">
+          <i class="fa-solid fa-paper-plane"></i>
+          Mesajı Gönder
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm" style="padding-bottom: 120px;">
+  <div class="container">
+    <div class="reveal" style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); height: 450px;">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2517.7647058823527!2d4.36!3d50.88!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0!2zRGlldWRvbm5lIExlZmV2cmVzdHJhYXQgNzU!5e0!3m2!1str!2sbe!4v1700000000000"
+        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/images/logo-main.png" alt="Hamidiye Bağış" />
+        <p>Brüksel Eğitim Merkezi ASBL bünyesinde faaliyet gösteren Hamidiye Bağış, her bağışı emanet bilinciyle ihtiyaç sahibine ulaştırır.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Hızlı Linkler</h4>
+        <ul>
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="bagis-yap.html">Bağış Yap</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Bağış Türleri</h4>
+        <ul>
+          <li><a href="bagis-yap.html?kategori=zekat">Zekat & Fitre</a></li>
+          <li><a href="bagis-yap.html?kategori=kumanya">Kumanya</a></li>
+          <li><a href="yol-sadakasi.html">Yol Sadakası</a></li>
+          <li><a href="bagis-yap.html?kategori=talebe">Talebe Sponsorluğu</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>İletişim</h4>
+        <div class="footer-contact">
+          <div><i class="fa-solid fa-location-dot"></i><span>Dieudonne Lefevrestraat 75<br />1020 Brussel, Belçika</span></div>
+          <div><i class="fa-solid fa-envelope"></i><span>info@hamidiyecami.be</span></div>
+          <div><i class="fa-solid fa-phone"></i><span>+32 493 344 665</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Hamidiye Bağış — Brüksel Eğitim Merkezi ASBL · BE 0777.549.921</div>
+      <div class="footer-bottom-links">
+        <a href="#">Çerez Politikası</a>
+        <a href="#">Gizlilik</a>
+        <a href="#">Disclaimer</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/32493344665" class="whatsapp-float" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
